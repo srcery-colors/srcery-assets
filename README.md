@@ -12,6 +12,7 @@ Click to expand previews
 ![black](./swatch/black_24.jpg)
 ![bright_black](./swatch/bright_black_24.jpg)
 ![dark_red](./swatch/dark_red_24.jpg)
+![dim_red](./swatch/dim_red_24.jpg)
 ![red](./swatch/red_24.jpg)
 ![bright_red](./swatch/bright_red_24.jpg)
 ![dark_green](./swatch/dark_green_24.jpg)
