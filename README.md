@@ -9,6 +9,7 @@ Click to expand previews
 <details>
 <summary><strong>Swatch</strong></summary>
 
+![hard_black](./swatch/hard_black_24.jpg)
 ![black](./swatch/black_24.jpg)
 ![bright_black](./swatch/bright_black_24.jpg)
 ![dark_red](./swatch/dark_red_24.jpg)
